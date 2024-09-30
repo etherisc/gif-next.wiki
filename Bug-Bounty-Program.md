@@ -10,7 +10,7 @@ We’re classifying and rewarding bug hunters like this:
 | Informational  | Consistency, syntax or style best practices. Generally pose a negligible level of risk, if any. E.g. typos, formatting of numbers. | 1,000 |
 
 **Links below will be added soon** 
-To help you on your hunt, we’ve pulled together a draft set of [use cases]() to show you how the products are intended to work. And a [Guide]() on how to use the testnet - you’ll be using _fake_ DIP, USDC and MATIC on the Polygon testnet. The final product will go live on the Ethereum main net. 
+To help you on your hunt, we’ve pulled together a draft set of [use cases]() to show you how the products are intended to work. TODO: testnet/prod ??? And a [Guide]() on how to use the testnet - you’ll be using _fake_ DIP, USDC and MATIC on the Polygon testnet. The final product will go live on the Ethereum main net. 
 
 We’re also looking for constructive feedback for our draft product materials / use cases. Please post these in the relevant Discord channel.  
 
