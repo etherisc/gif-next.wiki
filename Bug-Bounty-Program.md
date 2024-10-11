@@ -17,7 +17,6 @@ We’re also looking for constructive feedback for these draft use cases and….
 We want this to be super transparent so please put any feedback / your bugs into:
 * the [#discord](...)
 * (If you’re techy 😉 ) directly in Github 
-  * [Create GIF v3 issue](https://github.com/etherisc/gif-next/issues/new?assignees=&labels=bug%2Cbug+bounty&template=bug_bounty.yml&title=%5BBug%5D%3A+)
   * [Create Flight Delay issue](https://github.com/etherisc/flightdelay-ui/issues/new?assignees=&labels=bug%2Cbug+bounty&template=bug_bounty.yml&title=%5BBug%5D%3A+)
 
 # General Rules
