@@ -1,4 +1,4 @@
-We’re offering $DIP per unique bug found, and an extra $DIP 50,000 reward for the DIP Super Hunter 🦸🦹‍♀️  who finds the most unique significant bugs across the [GIF v3](https://github.com/etherisc/gif-next/) and [FlightDelay TODO](...) applications. 
+We’re offering $DIP per unique bug found, and an extra $DIP 50,000 reward for the DIP Super Hunter 🦸🦹‍♀️  who finds the most unique significant bugs across the [GIF v3](https://github.com/etherisc/gif-next/) and [FlightDelay](https://github.com/etherisc/flightdelay-ui) applications. 
 
 We’re classifying and rewarding bug hunters like this:
 
@@ -9,8 +9,6 @@ We’re classifying and rewarding bug hunters like this:
 | Low  | Effects are minimal in isolation and do not pose a significant danger to the project or its users. E.g. invalid error messages, missing links | 2,000 |
 | Informational  | Consistency, syntax or style best practices. Generally pose a negligible level of risk, if any. E.g. typos, formatting of numbers. | 1,000 |
 
-**Links below will be added soon** 
-To help you on your hunt, we’ve pulled together a draft set of [use cases]() to show you how the products are intended to work. TODO: testnet/prod ??? And a [Guide]() on how to use the testnet - you’ll be using _fake_ DIP, USDC and MATIC on the Polygon testnet. The final product will go live on the Ethereum main net. 
 
 We’re also looking for constructive feedback for our draft product materials / use cases. Please post these in the relevant Discord channel.  
 
@@ -25,7 +23,7 @@ We want this to be super transparent so please put any feedback / your bugs into
 # General Rules
 
 * Remember that we’ll only reward unique bugs found, so keep an eye on Github to check out which bugs have already been found (you don’t need a Github account to see this). [GIF v3 issues](https://github.com/etherisc/gif-next/issues), [FlightDelay issues](https://github.com/etherisc/flightdelay-ui/issues)
-* We’ll aim to pay DIP tokens 72h business hours after verification by the Etherisc team that the bug is authentic and unique. Keep an eye on the Github issue to check the status of your bug
+* We’ll aim to pay DIP tokens 14 days after verification by the Etherisc team that the bug is authentic and unique. Keep an eye on the Github issue to check the status of your bug
 * If you spot somebody that needs help during the hunt, or something doesn’t seem right, please support / call it out! 🙂
 * Once your bug has been verified we’ll notify you about the bug bounty you receive.
 * The Etherisc team has final say on which category the bug fits into, and who receives the DIP Super Hunter reward, it’s up to the Etherisc team how to do this
