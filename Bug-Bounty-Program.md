@@ -10,12 +10,9 @@ We’re classifying and rewarding bug hunters like this:
 | Informational  | Consistency, syntax or style best practices. Generally pose a negligible level of risk, if any. E.g. typos, formatting of numbers. | 1,000 |
 
 
-We’re also looking for constructive feedback for our draft product materials / use cases. Please post these in the relevant Discord channel.  
-
-We’re also looking for constructive feedback for these draft use cases and…. also offering 30,000 $DIP to a dedicated, committed member of the community to work closely with the team on an in-depth review / format of the product / launch materials. Please [let us know TODO](...) if you’re interested, and what you would bring!
 
 We want this to be super transparent so please put any feedback / your bugs into:
-* the [#discord](...)
+* the [#discord](https://discord.com/channels/359544998594609152/359544998594609153)
 * (If you’re techy 😉 ) directly in Github 
   * [Create Flight Delay issue](https://github.com/etherisc/flightdelay-ui/issues/new?assignees=&labels=bug%2Cbug+bounty&template=bug_bounty.yml&title=%5BBug%5D%3A+)
 
@@ -27,4 +24,3 @@ We want this to be super transparent so please put any feedback / your bugs into
 * Once your bug has been verified we’ll notify you about the bug bounty you receive.
 * The Etherisc team has final say on which category the bug fits into, and who receives the DIP Super Hunter reward, it’s up to the Etherisc team how to do this
 * The Etherisc team has already tested the products so is not taking part in the hunt or receiving $DIP for the hunt
-* This is a first for Etherisc so any suggestions / feedback welcome
